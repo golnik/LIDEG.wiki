@@ -58,6 +58,6 @@ This allows you to specify which simulations' results—pulse, k-space, or real-
 
 Up to now, you have finish all the simulation. This procedure sets the stage for running your simulation, offering a balance between customization and structure.
 
-#Results
+# Results
 
 
