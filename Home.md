@@ -4,5 +4,5 @@ This is the tutorial for how to use this code. It will cover download, enviormen
 
 
 '''
-cmake ../code/ -DCMAKE\_TOLCHAIN\_FILE\\=../cmaketoolchainfiles/UofA\_HPC\_gnu.cmake
+cmake ../code/ -DCMAKE_TOLCHAIN_FILE=../cmaketoolchainfiles/UofA_HPC_gnu.cmake
 '''
