@@ -1,4 +1,3 @@
-This is a short tutorial on how to use graphene code.
+# Introduction
 
-**The Cauchy-Schwarz Inequality**
-$$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
+This is the tutorial for how to use this code. It will cover download, enviorment set up, code executation, and results. 
