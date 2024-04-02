@@ -36,8 +36,8 @@ This document provides an overview of the input file for a specific simulation. 
 
 ## Propagation
 
-- `tmin`: Time start in femtoseconds (fs).
-- `tmax`: Time end in femtoseconds (fs).
+- `tmin`: Time start in fs.
+- `tmax`: Time end in fs.
 - `Nt`: Number of time points.
 - `ddt`: Time step increment.
 - `err_abs`: Absolute error tolerance.
@@ -54,7 +54,7 @@ This document provides an overview of the input file for a specific simulation. 
 - `type`: Grid type for real space lattice.
 - `Nclx`, `Ncly`: Number of cells in x and y directions.
 - `Rmax`: Maximum radius.
-- Dimensions in Angstroms (Å): `xmin`, `xmax`, `ymin`, `ymax`, `zmin`, `zmax`.
+- Dimensions in Angstroms: `xmin`, `xmax`, `ymin`, `ymax`, `zmin`, `zmax`.
 - Number of grid points: `Nx`, `Ny`, `Nz`.
 
 ## Field
@@ -66,11 +66,11 @@ This document provides an overview of the input file for a specific simulation. 
 
 - `model`: Theoretical model used.
 - `layers`: Number of layers in the system.
-- `d`, `a`: Lattice constants in Angstroms (Å).
-- `e2p`: Energy parameter in electronvolts (eV).
-- `gamma`: Gamma parameters in eV.
-- `s`: Scaling parameters.
-- `Z`: Atomic number.
+- `d`, `a`: Lattice constants in Angstroms.
+- `e2p`: Energy of orbital in eV.
+- `gamma`: Electron hopping energy in eV.
+- `s`: Orbitals overlapping.
+- `Z`: Effective nuclear charge.
 - `Td`: Temperature in Kelvin.
 
 ## Output
