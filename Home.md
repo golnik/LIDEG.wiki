@@ -67,7 +67,7 @@ This document provides an overview of the input file for a specific simulation. 
 - `model`: Theoretical model used.
 - `layers`: Number of layers in the system.
 - `d`: Lattice constants in Angstroms.
-- `a`: Distance between adjacent layer
+- `a`: Distance between adjacent layer in Angstroms.
 - `e2p`: Energy of orbital in eV.
 - `gamma`: Electron hopping energy in eV.
 - `s`: Orbitals overlapping.
