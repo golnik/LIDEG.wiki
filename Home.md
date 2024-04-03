@@ -60,7 +60,7 @@ This document provides an overview of the input file for a specific simulation. 
 ## Field
 
 - `fname`: File name for the field data.
-- `E0`: Field strength in V/nm.
+- `E0`: Field magnitude in V/nm.
 
 ## System
 
