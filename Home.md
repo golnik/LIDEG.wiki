@@ -64,7 +64,7 @@ This document provides an overview of the input file for a specific simulation. 
 
 ## System
 
-- `model`: Theoretical model used.
+- `model`: Theoretical model used. 
 - `layers`: Number of layers in the system.
 - `d`: Lattice constants in Angstroms.
 - `a`: Distance between adjacent layer in Angstroms.
