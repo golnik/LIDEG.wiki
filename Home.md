@@ -1,4 +1,4 @@
-# Introdcution
+# Introduction
 
 This graphene project encompasses a range of simulations triggered by laser excitation, including k-space dynamics, real-space dynamics, diffraction, interference, and conductivity. The computational framework is based on the tight-binding model and the semiconductor Bloch equations. The theoretical foundations are detailed in this paper. (TBD)
 
