@@ -10,3 +10,11 @@ The code implements the nearest-neighbor tight-binding model of graphene includi
   - [Laser-driven electron dynamics](Simulation-Results-Dynamics)
   - [Attosecond electron diffraction](Simulation-Results-Diffraction)
   - [Laser-assisted conductivity](Simulation-Results-Conductivity)
+
+## Publications
+
+Results of simulations obtained using the LIDEG code have been published in the following papers:
+
+* M. Yuan, N. V. Golubev, Attosecond Diffraction Imaging of Electron Dynamics in Solids, [arXiv:2407.03537](https://arxiv.org/abs/2407.03537)
+* D. Hui, H. Alqattan, M. Sennary, N. V. Golubev, M. Th. Hassan, Attosecond Electron Microscopy, [arXiv:2305.03014](https://arxiv.org/abs/2305.03014)
+* M. Sennary, J. Shah, M. Yuan, A. Mahjoub, V. Pervak, N. Golubev, M. Hassan, Light-induced quantum tunnelling current in graphene, [arXiv:2407.16810](https://arxiv.org/abs/2407.16810)
