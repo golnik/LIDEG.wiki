@@ -7,9 +7,9 @@ The code implements the nearest-neighbor tight-binding model of graphene includi
 ## Content
 
 - [Installation](Installation)
-- [Code execution](Code-execution)
 - [Input File Overview](Input-File-Overview)
-- Visualization of results of simulations
+- [Code execution](Code-execution)
+- Visualizing results of simulations
 - Examples
   - [Laser-driven electron dynamics](Simulation-Results-Dynamics)
   - [Attosecond electron diffraction](Simulation-Results-Diffraction)
